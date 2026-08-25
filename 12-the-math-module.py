@@ -2,7 +2,7 @@
 # of mathematical functions and constants
 
 # import or call the math library
-import math
+import math 
 
 # using the math module to print values of some constants
 print(math.pi)
@@ -38,7 +38,7 @@ print(math.degrees(math.pi))
 print(math.degrees(math.tau))
 print(math.degrees(2.735627))
 
-# use to calculate T=the Euclidean distance between two points
+# use to calculate The Euclidean distance between two points
 point1 = (2, 8)
 point2 = (-3, 4)
 print(math.dist(point1, point2))
