@@ -173,3 +173,97 @@ name = "pyTHon"
 print(name.swapcase())
 name = "Python"
 print(name.swapcase())
+
+
+# String Cleaning using Methods
+# String cleaning is very important in programming b/c it helps us to easily clean
+# textual data/information 
+
+# strip() ==> It is used to remove spaces from both sides of a string
+
+name = " John Smith "
+print(name)
+print(name.strip())
+name = " John Smith"
+print(name.strip())
+name = "John Smith   "
+print(name.strip())
+
+# lstrip() ==> to remove spaces from the left side
+name = "   John Smith "
+print(name.lstrip())
+
+# rstrip() ==> to remove spaces from the right side
+name = " John Smith "
+print(name.rstrip())
+
+# How to remove a specific character
+# To remove a charcater using the strip() that character has to be provided as 
+# an argument within the method
+
+message = "***Python**"
+print(message)
+print(message.strip("*"))
+
+text = "***##Python##***"
+print(text.strip("*").strip("#"))
+
+# replace() ==> This replaces text or character with another
+message = "We love coding in Java"
+print(message)
+print(message.replace("Java", "Python"))
+
+name = "John Smith"  # John_Smith
+print(name.replace(" ", "_"))
+
+# +1-675-7008-567 ===> +16757008567
+number = "+1-675-7008-567"
+print(number.replace("-", ""))
+
+# Transformation of strings into collections
+# split() ==> it transform a string into a collection.
+message = "We are learning Python Programming"
+print(message.split())
+
+word = "python"
+print(word.split())
+
+message = "We,are,good"
+print(message.split(","))
+
+# Transformation of a collection into a string
+# join()  ==> this is just opposite of split()
+message = ['We', 'are', 'learning', 'Python', 'Programming']
+print(type(message))
+string_message = " ".join(message)
+print(string_message)
+
+list_word = ["Python", "is", "amazing"] # Python is amazing
+print(" ".join(list_word))
+
+
+# Using strip(), split() and join() together
+name = "John    Smith  "   # return John Smith
+clean_name = name.strip().split()
+clean_name = " ".join(clean_name)
+print(clean_name)
+
+# Find Text in a string
+# find()  ==> use to find te index of a word/text or character in a string
+message = "we loving coding in python programming"
+print(message.find("python"))
+print(message.find("in "))
+print(message.find("xyz")) # this returns -1 if the text is not found
+
+# index() ==> similar to find() but will raise an error if the text/character is not found
+message = "we loving coding in python programming"
+print(message.index("python"))
+print(message.index("in "))
+#print(message.index("xyz"))
+
+# Counting of string characters
+# count() ==> use to count a character in a string
+message = "we loving coding in python programming"
+print(message.count('p'))
+print(message.count('o'))
+print(message.count('in'))
